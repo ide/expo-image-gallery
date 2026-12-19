@@ -5,21 +5,17 @@
   "orientation": "portrait",
   "icon": "./assets/icon.png",
   "userInterfaceStyle": "light",
-  "splash": {
-    "image": "./assets/splash.png",
-    "resizeMode": "contain",
-    "backgroundColor": "#ffffff"
-  },
-  "updates": {
-    "fallbackToCacheTimeout": 0
-  },
-  "assetBundlePatterns": [
-    "**/*"
-  ],
   "scheme": "expoimagegallery",
   "plugins": [
     "expo-router",
-    "expo-build-properties"
+    [
+      "expo-splash-screen",
+      {
+        "image": "./assets/splash.png",
+        "resizeMode": "contain",
+        "backgroundColor": "#ffffff"
+      }
+    ]
   ],
   "ios": {
     "supportsTablet": true,
@@ -30,7 +26,6 @@
       "foregroundImage": "./assets/adaptive-icon.png",
       "backgroundColor": "#FFFFFF"
     },
-    "edgeToEdgeEnabled": true,
     "package": "dev.ide.expoimagegallery"
   },
   "web": {

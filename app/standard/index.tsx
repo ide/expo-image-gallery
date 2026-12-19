@@ -1,13 +1,14 @@
 import { Image } from 'expo-image';
 import { Stack } from 'expo-router';
+import type { JSX } from 'react';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 
-export default function Page() {
+export default function Page(): JSX.Element {
   return (
     <>
       <Stack.Screen options={{ title: 'Universal Expo Image Components' }} />
       <ScrollView
-        contentInsetAdjustmentBehavior="always"
+        contentInsetAdjustmentBehavior="automatic"
         contentContainerStyle={styles.contentContainer}
       >
         <Text style={styles.description}>
@@ -80,13 +81,8 @@ export default function Page() {
 }
 
 const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-  },
   contentContainer: {
-    flex: 1,
     alignItems: 'flex-start',
-    justifyContent: 'space-between',
     padding: 18,
   },
   description: {
@@ -94,7 +90,6 @@ const styles = StyleSheet.create({
   },
   gallery: {
     alignSelf: 'stretch',
-    flex: 1,
   },
   row: {
     flexDirection: 'row',
